@@ -34,3 +34,12 @@ def test_negative_refund():
 
     with pytest.raises(ValueError):
         service.process_refund(payment, -100)
+        
+def test_invalid_refund_amount():
+
+    payment = Payment(104, 1000)
+
+    service = RefundService()
+
+    with pytest.raises(ValueError):
+        service.process_refund(payment, "500")        
