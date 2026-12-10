@@ -1,6 +1,6 @@
 class Payment:
 
-    def __init__(self, payment_id, amount, status="SUCCESS"):
+    def __init__(self, payment_id, amount, status="PAID"):
         self.payment_id = payment_id
         self.amount = amount
         self.status = status
