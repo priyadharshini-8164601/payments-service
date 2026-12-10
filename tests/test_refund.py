@@ -13,7 +13,7 @@ def test_successful_refund():
     result = service.process_refund(payment, 500)
 
     assert result["refund_amount"] == 500
-    assert result["status"] == "REFUND_SUCCESS"
+    assert result["status"] == "REFUND_COMPLETED"
 
 
 def test_refund_exceeds_payment():
