@@ -13,5 +13,5 @@ class RefundService:
         return {
             "payment_id": payment.payment_id,
             "refund_amount": refund_amount,
-            "status": "REFUND_SUCCESS"
+            "status": "REFUND_APPROVED"
         }

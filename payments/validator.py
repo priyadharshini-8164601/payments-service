@@ -9,7 +9,7 @@ class RefundValidator:
             raise ValueError("Only successful payments can be refunded")
 
         if refund_amount <= 0:
-            raise ValueError("Refund amount must be positive")
+            raise ValueError("Refund amount must be greater than zero")
 
         if refund_amount > payment.amount:
             raise ValueError("Refund amount exceeds payment amount")
